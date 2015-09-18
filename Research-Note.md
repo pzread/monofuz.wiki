@@ -7,3 +7,4 @@
 2. http://www.peachfuzzer.com/
 3. https://github.com/matusmarhefka/dfuzzer
 4. http://lcamtuf.coredump.cx/afl/
+5. https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
