@@ -6,6 +6,7 @@
 
 ## Found
 1. [ Taint-based directed whitebox fuzzing](http://dl.acm.org/citation.cfm?id=1555061)
+2. [Coverage Maximization Using Dynamic Taint Tracing](https://www.ll.mit.edu/mission/cybersec/publications/publication-files/full_papers/07-03-02_Leek_TR-1112.pdf)
 
 # Related Project
 1. https://github.com/mrash/afl-cov
