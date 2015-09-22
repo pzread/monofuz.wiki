@@ -10,6 +10,8 @@
 3. [Polyglot: Automatic Extraction of Protocol. Message Format using Dynamic Binary Analysis](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1007&context=ece)
 4. [Automatic Network Protocol Analysis](https://www.cs.ucsb.edu/~chris/research/doc/ndss08_protocol.pdf)
 5. [Deriving Input Syntactic Structure From Execution](http://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2695&context=cstech)
+6. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
+7. [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 
 # Related Project
 1. https://github.com/mrash/afl-cov
