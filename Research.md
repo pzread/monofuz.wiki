@@ -5,6 +5,7 @@
 3. [Hybrid Fuzz Testing: Discovering Software Bugs via Fuzzing and Symbolic Execution](http://reports-archive.adm.cs.cmu.edu/anon/2012/CMU-CS-12-116.pdf)
 4. [ Taint-based directed whitebox fuzzing](http://dl.acm.org/citation.cfm?id=1555061)
 5. [Coverage Maximization Using Dynamic Taint Tracing](https://www.ll.mit.edu/mission/cybersec/publications/publication-files/full_papers/07-03-02_Leek_TR-1112.pdf)
+6. [The Evolving Art of Fuzzing](http://www.vdalabs.com/tools/The_Evolving_Art_of_Fuzzing.pdf)
 
 ## Found
 + [Polyglot: Automatic Extraction of Protocol. Message Format using Dynamic Binary Analysis](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1007&context=ece)
