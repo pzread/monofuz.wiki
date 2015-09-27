@@ -6,6 +6,7 @@
 4. [ Taint-based directed whitebox fuzzing](http://dl.acm.org/citation.cfm?id=1555061)
 5. [Coverage Maximization Using Dynamic Taint Tracing](https://www.ll.mit.edu/mission/cybersec/publications/publication-files/full_papers/07-03-02_Leek_TR-1112.pdf)
 6. [The Evolving Art of Fuzzing](http://www.vdalabs.com/tools/The_Evolving_Art_of_Fuzzing.pdf)
+7. [Optimizing Seed Selection for Fuzzing](https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-rebert.pdf)
 
 ## Found
 + [Polyglot: Automatic Extraction of Protocol. Message Format using Dynamic Binary Analysis](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1007&context=ece)
@@ -14,6 +15,7 @@
 + [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
 + [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 + [Automated Software Test Data Generation](http://www.cc.gatech.edu/~harrold/6340/cs6340_fall2009/Readings/korel-test-generation.pdf)
++ [Scheduling Black-box Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/ccs13-woo.pdf)
 
 # Related Project
 1. https://github.com/mrash/afl-cov
