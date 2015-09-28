@@ -24,3 +24,6 @@
 3. https://github.com/matusmarhefka/dfuzzer
 4. http://lcamtuf.coredump.cx/afl/
 5. https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
+6. http://caca.zoy.org/wiki/zzuf
+7. http://security.ece.cmu.edu/coverset/
+8. https://www.cert.org/vulnerability-analysis/tools/bff.cfm?
