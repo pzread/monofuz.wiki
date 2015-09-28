@@ -7,6 +7,7 @@
 5. [Coverage Maximization Using Dynamic Taint Tracing](https://www.ll.mit.edu/mission/cybersec/publications/publication-files/full_papers/07-03-02_Leek_TR-1112.pdf)
 6. [The Evolving Art of Fuzzing](http://www.vdalabs.com/tools/The_Evolving_Art_of_Fuzzing.pdf)
 7. [Optimizing Seed Selection for Fuzzing](https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-rebert.pdf)
+8. [Program-Adaptive Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/oakland15-cha.pdf)
 
 ## Found
 + [Polyglot: Automatic Extraction of Protocol. Message Format using Dynamic Binary Analysis](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1007&context=ece)
