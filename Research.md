@@ -8,6 +8,8 @@
 6. [The Evolving Art of Fuzzing](http://www.vdalabs.com/tools/The_Evolving_Art_of_Fuzzing.pdf)
 7. [Optimizing Seed Selection for Fuzzing](https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-rebert.pdf)
 8. [Program-Adaptive Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/oakland15-cha.pdf)
+9. [Scheduling Black-box Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/ccs13-woo.pdf)
+10. [TaintScope: A Checksum-Aware Directed Fuzzing Tool for Automatic Software Vulnerability Detection](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5504701&tag=1)
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
@@ -18,7 +20,6 @@
 + [Deriving Input Syntactic Structure From Execution](http://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2695&context=cstech)
 + [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 + [Automated Software Test Data Generation](http://www.cc.gatech.edu/~harrold/6340/cs6340_fall2009/Readings/korel-test-generation.pdf)
-+ [Scheduling Black-box Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/ccs13-woo.pdf)
 
 # Related Project
 1. https://github.com/mrash/afl-cov
