@@ -20,6 +20,7 @@
 + [Deriving Input Syntactic Structure From Execution](http://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2695&context=cstech)
 + [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 + [Automated Software Test Data Generation](http://www.cc.gatech.edu/~harrold/6340/cs6340_fall2009/Readings/korel-test-generation.pdf)
++ [Search-Based Software Testing: Past, Present and Future](http://philmcminn.staff.shef.ac.uk/publications/c18.pdf)
 
 # Related Project
 1. https://github.com/mrash/afl-cov
