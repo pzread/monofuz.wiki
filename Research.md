@@ -10,6 +10,8 @@
 8. [Program-Adaptive Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/oakland15-cha.pdf)
 9. [Scheduling Black-box Mutational Fuzzing](http://users.ece.cmu.edu/~sangkilc/papers/ccs13-woo.pdf)
 10. [TaintScope: A Checksum-Aware Directed Fuzzing Tool for Automatic Software Vulnerability Detection](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5504701&tag=1)
+11. [Dowsing for overﬂows: A guided fuzzer to ﬁnd buffer boundary violations
+](http://publik.tuwien.ac.at/files/PubDat_223447.pdf)
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
