@@ -12,6 +12,7 @@
 10. [TaintScope: A Checksum-Aware Directed Fuzzing Tool for Automatic Software Vulnerability Detection](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5504701&tag=1)
 11. [Dowsing for overﬂows: A guided fuzzer to ﬁnd buffer boundary violations
 ](http://publik.tuwien.ac.at/files/PubDat_223447.pdf)
+12. [Search-Based Software Testing: Past, Present and Future](http://philmcminn.staff.shef.ac.uk/publications/c18.pdf)
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
@@ -22,7 +23,15 @@
 + [Deriving Input Syntactic Structure From Execution](http://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2695&context=cstech)
 + [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 + [Automated Software Test Data Generation](http://www.cc.gatech.edu/~harrold/6340/cs6340_fall2009/Readings/korel-test-generation.pdf)
-+ [Search-Based Software Testing: Past, Present and Future](http://philmcminn.staff.shef.ac.uk/publications/c18.pdf)
++ Constructing Subtle Faults Using Higher Order Mutation Testing
++ Pareto Efficient Multi-Objective Test Case Selection
++ Empirical evaluation of a nesting testability transformation for evolutionary testing
++ Evolutionary Testing in the Presence of Loop–Assigned Flags: A Testability Transformation Approach
++ Testability Transformation
++ Data Dependence Based Testability Transformation in Automated Test Generation
++ The Species per Path Approach to Search-Based Test Data Generation
++ Handling Dynamic Data Structures in Search Based Testing
++ An Empirical Investigation Into Branch Coverage for C Programs Using CUTE and AUSTIN
 
 # Related Project
 1. https://github.com/mrash/afl-cov
