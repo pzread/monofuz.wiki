@@ -13,6 +13,7 @@
 11. [Dowsing for overﬂows: A guided fuzzer to ﬁnd buffer boundary violations
 ](http://publik.tuwien.ac.at/files/PubDat_223447.pdf)
 12. [Search-Based Software Testing: Past, Present and Future](http://philmcminn.staff.shef.ac.uk/publications/c18.pdf)
+13. An Empirical Investigation Into Branch Coverage for C Programs Using CUTE and AUSTIN
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
@@ -31,7 +32,6 @@
 + Data Dependence Based Testability Transformation in Automated Test Generation
 + The Species per Path Approach to Search-Based Test Data Generation
 + Handling Dynamic Data Structures in Search Based Testing
-+ An Empirical Investigation Into Branch Coverage for C Programs Using CUTE and AUSTIN
 
 # Related Project
 1. https://github.com/mrash/afl-cov
