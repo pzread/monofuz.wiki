@@ -14,15 +14,17 @@
 ](http://publik.tuwien.ac.at/files/PubDat_223447.pdf)
 12. [Search-Based Software Testing: Past, Present and Future](http://philmcminn.staff.shef.ac.uk/publications/c18.pdf)
 13. An Empirical Investigation Into Branch Coverage for C Programs Using CUTE and AUSTIN
+14. Heuristics for Scalable Dynamic Test Generation
+15. Directed Test Generation for Effective Fault Localization
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
+2. [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 
 ## Found
 + [Polyglot: Automatic Extraction of Protocol. Message Format using Dynamic Binary Analysis](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1007&context=ece)
 + [Automatic Network Protocol Analysis](https://www.cs.ucsb.edu/~chris/research/doc/ndss08_protocol.pdf)
 + [Deriving Input Syntactic Structure From Execution](http://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2695&context=cstech)
-+ [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 + [Automated Software Test Data Generation](http://www.cc.gatech.edu/~harrold/6340/cs6340_fall2009/Readings/korel-test-generation.pdf)
 + Constructing Subtle Faults Using Higher Order Mutation Testing
 + Pareto Efficient Multi-Objective Test Case Selection
