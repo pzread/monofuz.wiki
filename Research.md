@@ -16,6 +16,7 @@
 13. An Empirical Investigation Into Branch Coverage for C Programs Using CUTE and AUSTIN
 14. Heuristics for Scalable Dynamic Test Generation
 15. Directed Test Generation for Effective Fault Localization
+16. Checksum-Aware Fuzzing Combined with Dynamic Taint Analysis and Symbolic Execution
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
