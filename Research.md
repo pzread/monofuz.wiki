@@ -17,6 +17,7 @@
 14. Heuristics for Scalable Dynamic Test Generation
 15. Directed Test Generation for Effective Fault Localization
 16. Checksum-Aware Fuzzing Combined with Dynamic Taint Analysis and Symbolic Execution
+17. Testability Transformation
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
@@ -31,7 +32,6 @@
 + Pareto Efficient Multi-Objective Test Case Selection
 + Empirical evaluation of a nesting testability transformation for evolutionary testing
 + Evolutionary Testing in the Presence of Loop–Assigned Flags: A Testability Transformation Approach
-+ Testability Transformation
 + Data Dependence Based Testability Transformation in Automated Test Generation
 + The Species per Path Approach to Search-Based Test Data Generation
 + Handling Dynamic Data Structures in Search Based Testing
