@@ -19,6 +19,7 @@
 16. Checksum-Aware Fuzzing Combined with Dynamic Taint Analysis and Symbolic Execution
 17. Testability Transformation
 18. Under-Constrained Symbolic Execution: Correctness Checking for Real Code
+19. Under-constrained Execution: Making Automatic Code Destruction Easy and Scalable
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
