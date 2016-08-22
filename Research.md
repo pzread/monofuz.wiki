@@ -26,6 +26,9 @@
 2. [Nelder–Mead method](https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method)
 
 ## Found
++ twice the bits, twice the trouble: vulnerabilities induced by migrating to 64-bit platforms
++ Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR
++ [Coverage-based Greybox Fuzzing as Markov Chain](http://www.comp.nus.edu.sg/~abhik/pdf/CCS16.pdf)
 + [Polyglot: Automatic Extraction of Protocol. Message Format using Dynamic Binary Analysis](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1007&context=ece)
 + [Automatic Network Protocol Analysis](https://www.cs.ucsb.edu/~chris/research/doc/ndss08_protocol.pdf)
 + [Deriving Input Syntactic Structure From Execution](http://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2695&context=cstech)
