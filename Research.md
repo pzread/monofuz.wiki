@@ -21,6 +21,7 @@
 18. Under-Constrained Symbolic Execution: Correctness Checking for Real Code
 19. Under-constrained Execution: Making Automatic Code Destruction Easy and Scalable
 20. [Coverage-based Greybox Fuzzing as Markov Chain](http://www.comp.nus.edu.sg/~abhik/pdf/CCS16.pdf)
+21. [Driller: Augmenting Fuzzing Through Selective Symbolic Execution](https://www.internetsociety.org/sites/default/files/blogs-media/driller-augmenting-fuzzing-through-selective-symbolic-execution.pdf)
 
 ## Knowledge
 1. [Golden section search](https://en.wikipedia.org/wiki/Golden_section_search)
